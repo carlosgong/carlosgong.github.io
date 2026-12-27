@@ -10,12 +10,16 @@
 <body>
     <h1><a id="site-title" href="../index.html">Journal of Carlos Gong</a></h1>
     <div class="nav-links">
-        <a href="../index.html">Home</a> | <a href="../rss.xml">RSS</a> | <a href="../reader/index.html">Reader</a>
+        <a href="../index.html">Home</a> | <a href="../rss.xml">RSS</a>
     </div>
     <hr id="title-section-ender">
     <article>
         <h1 id="post-title">20260131: The "Read-it-Later" List</h1>
-<p>我在首页的 navigation 区新增了一个「<a href="../reader/index.html">Reader</a>」页面。</p>
+        <div class="callout">
+            <h4>Note:</h4>
+            <p>已经在 2026.12.27 移除了 Reader 部分的内容。</p>
+        </div>
+<p>我在首页的 navigation 区新增了一个「Reader」页面。</p>
 <p>页面的内容，现在大部分是我每天遇到的、想看一下、但是没有耐心读的英语长文。</p>
 <p>尽管目录页面还是尊重原文，采用原本的英语标题，但是每个文章详情页面都有「中文」和「英文」两个版本。</p>
 <h3>为什么做了这个页面？</h3>
@@ -36,7 +40,7 @@
 <ul>
 <li>用 <a href="https://github.com/obsidianmd/obsidian-clipper">Obsidian 的插件</a> 来把英语文章页面转换为 markdown 格式。我不喜欢 Obsidian，但是它的 web clipper 确实是我试过的同类产品里最好的；</li>
 <li>把 md 格式的文件添加到一个目录里，然后告诉 Claude Code 或者 Codex 遵循仓库里的 CLAUDE.md 来工作；</li>
-<li>Claude Code 或者 Codex 会先按照我给出的 <a href="../reader/docs/translationPrompt.md">简单 prompt</a> 来翻译一份中文版本的 md 文件，然后把这两个文件分别生成 HTML 页面，最后更新 Reader 首页，添加一个条目；</li>
+<li>Claude Code 或者 Codex 会先按照我给出的 简单 prompt 来翻译一份中文版本的 md 文件，然后把这两个文件分别生成 HTML 页面，最后更新 Reader 首页，添加一个条目；</li>
 <li>在这个过程中，图片也都会被下载下来，放到一个目录里，供本地保存和被 HTML 文件引用——我坚持所有数据都要有纯离线可用版本。</li>
 </ul>
 <p>以前在本地用过脚本来规范化 md 文件和中英文 HTML 的输出，但是自从有了 Claude Code 和 Codex，我已经懒得专门去终端运行任何脚本了——自然语言打字指挥多方便啊，it's not like 我很缺 token 钱，对吧 :-) </p>
