@@ -83,7 +83,7 @@
       <link>https://carlosgong.github.io/posts/2026122701.html</link>
       <description><![CDATA[
         <h1 id="post-title">20261227: Arc 浏览器是一过性的资本悲剧</h1>
-        <div class="callout">
+        <div style="border: #444 solid 1px; padding: 5px 10px; border-radius: 5px; margin: 20px 0;">
             <h4>Note:</h4>
             <p>12 月的一个比较重要的事情是：Arc 浏览器关停了。</p>
             <p>在 2025 年 6 月份，Arc 浏览器停止新功能开发的时候，我曾经写过一篇这样的文章，发在 Telegram channel 上，讲述我不太理解 Arc 浏览器为什么会存在。</p>
@@ -132,7 +132,7 @@
       <link>https://carlosgong.github.io/posts/2026013101.html</link>
       <description><![CDATA[
         <h1 id="post-title">20260131: The "Read-it-Later" List</h1>
-        <div class="callout">
+        <div style="border: #444 solid 1px; padding: 5px 10px; border-radius: 5px; margin: 20px 0;">
             <h4>Note:</h4>
             <p>已经在 2026.12.27 移除了 Reader 部分的内容。</p>
         </div>
